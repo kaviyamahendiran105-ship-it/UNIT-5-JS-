@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Browser Storage</title>
+    <style>
+        body { font-family: Arial; max-width: 600px; margin: 40px auto; padding: 20px; background: #f0f0f0; }
+        .card { background: white; padding: 20px; border-radius: 8px; }
+        input { padding: 8px; margin: 5px 0; width: 70%; }
+        button { background: #007bff; color: white; border: none; padding: 8px 15px; margin: 5px; cursor: pointer; border-radius: 4px; }
+        .output { background: #e9ecef; padding: 15px; margin-top: 20px; font-family: monospace; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Browser Storage (localStorage & sessionStorage)</h2>
+    <input type="text" id="keyInput" placeholder="Key">
+    <input type="text" id="valueInput" placeholder="Value">
+    <button id="saveLocalBtn">Save to localStorage</button>
+    <button id="saveSessionBtn">Save to sessionStorage</button>
+    <button id="showAllBtn">Show All Storage</button>
+    <button id="clearLocalBtn">Clear localStorage</button>
+    <div class="output" id="output">Output:<br></div>
+</div>
+<script src="browser_storage.js"></script>
+</body>
+</html>
